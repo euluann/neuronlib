@@ -38,7 +38,7 @@ int main(void){
   // Your traning and inference code here
 }
 ```
-See more usage examples in [Digit Recognition Repository](github.com/euluann/digit-recognition)
+See more usage examples in [Digit Recognition Repository](https://github.com/euluann/digit-recognition)
 
 ## Building
 Requires GCC or another compatible C compiler
