@@ -1,4 +1,4 @@
-# libneuron
+# neuronlib
 A lightweight neural network library written in C, implementing forward propagation and backpropagation from scratch.
 
 ## Features
