@@ -5,14 +5,17 @@
 #ifndef NEURON_H
 #define NEURON_H
 
+#include "version.h"
+
 #include <stddef.h>
 #include <stdbool.h>
 #include <stdint.h>
 #include <stdio.h>
 
+const char *neuron_version(void);
+
 // Funcao para ler 32 bits (4 bytes) de um arquivo escrito em Big Endian em uma maquina Little Endian
 uint32_t read_u32(FILE *file);
-
 
 // Estrutura onde ficara as memorias que o algoritmo reutilizara
 typedef struct {
